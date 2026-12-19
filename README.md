@@ -6,7 +6,7 @@ I'm Denys, a developer from Ukraine. I enjoy exploring new features and tools, w
 
 ## 💼 Work Experience
 
-**Mid-level Angular Developer** | Yevosynergy Company | Nigeria, Jalingo
+**Mid-level Angular Developer** | Yevosynergy Company | Nigeria, Jalingo | 
 *June 2024 – May 2026*
 - Built websites from scratch using Angular: layout, components and full front-end development
 - Integrated and tested APIs
